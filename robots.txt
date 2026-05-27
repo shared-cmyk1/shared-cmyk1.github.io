@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shared-cmyk1.github.io/hyemin-blog/sitemap.xml
